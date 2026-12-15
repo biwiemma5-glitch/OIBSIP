@@ -1,7 +1,30 @@
-# Pizza Delivery Full-Stack App
+# Oasis Infobyte Internship (OIBSIP)
 
-Source files supplied for the OIBSIP Web Development Level 3 pizza delivery project. This folder includes the supplied Node/Express files and React view files. It excludes local `node_modules`, the local `.env`, and the nested `files.zip`; install dependencies with npm and fill a local `.env` from `.env.example` before running.
+Project submissions arranged as one project folder per task, using Oasis-style track, level, and task prefixes.
 
-The source snapshot references models, routes, middleware, and jobs that are not present in the supplied folder. Treat this as the provided project snapshot; review and complete those pieces before presenting it as a runnable full-stack application.
+## Web Development
 
-Do not commit `.env` or real service credentials.
+- `WebDev-L1-LandingPage/`
+- `WebDev-L1-PersonalPortfolio/`
+- `WebDev-L1-TemperatureConverter/`
+- `WebDev-L2-Calculator/`
+- `WebDev-L3-PizzaDeliveryFullStack/`
+
+## Java Development
+
+- `Java-Task2-NumberGuessingGame/`
+- `Java-Task3-ATMInterface/`
+- `Java-Task4-OnlineExaminationSystem/`
+
+## Graphics Design
+
+- `GraphicsDesign-Task1-PostersAndFliers/`
+- `GraphicsDesign-Task2-LogoDesign/`
+- `GraphicsDesign-Task3-BusinessCardDesign/`
+- `GraphicsDesign-Task4-Infographic/`
+
+## Data Science
+
+- `DataScience-Task1-IrisFlowerClassification/`
+
+Each task folder contains its own project files and README. The provided task list requires three Data Science tasks; only Task 1 was supplied. The supplied Pizza Delivery project is a partial source snapshot; its task README notes missing referenced components. Never commit local credentials; use `.env.example` where provided.
