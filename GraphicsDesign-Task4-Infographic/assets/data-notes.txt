@@ -1,0 +1,4 @@
+Title: The Power Is Shifting — Renewable electricity, 2025.
+Charted values: global renewables 33.8%; Brazil 86.6%; United Kingdom 52.0%; Romania 47.0%; World 33.8%; United States 25.6%. Global generation mix labels rounded to 34% renewables, 9% nuclear, 57% fossil fuels.
+Sources: Ember via Our World in Data, Electricity Mix (2025) https://ourworldindata.org/electricity-mix and OWID Grapher dataset https://ourworldindata.org/grapher/electricity-mix. Renewable sources in the source include solar, wind, hydropower, bioenergy, geothermal, wave, and tidal.
+Artwork uses custom drawn icons and bar chart. Values accessed 2026-12-15.
